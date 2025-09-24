@@ -1,0 +1,9 @@
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.csproj.AssemblyReference.cache
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.Properties.Resources.resources
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.csproj.GenerateResource.cache
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.csproj.CoreCompileInputs.cache
+C:\Users\Дмитрий\source\repos\LK\LK\bin\Debug\LK.exe.config
+C:\Users\Дмитрий\source\repos\LK\LK\bin\Debug\LK.exe
+C:\Users\Дмитрий\source\repos\LK\LK\bin\Debug\LK.pdb
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.exe
+C:\Users\Дмитрий\source\repos\LK\LK\obj\Debug\LK.pdb
